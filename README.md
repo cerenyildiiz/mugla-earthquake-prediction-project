@@ -1,0 +1,1 @@
+# mugla-earthquake-prediction-project
